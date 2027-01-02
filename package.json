@@ -19,7 +19,7 @@
     "astro": "astro"
   },
   "dependencies": {
-    "astro": "7.5.4",
+    "astro": "7.5.8",
     "canvas-confetti": "1.9.4"
   },
   "devDependencies": {
